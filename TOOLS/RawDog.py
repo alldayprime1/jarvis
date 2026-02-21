@@ -60,15 +60,19 @@ class TaskExecutor:
         }
 
         # Initialize Rawdog if enabled
+        self._rawdog_instance = None
         if self._rawdog_enabled:
-            self._rawdog_instance: webscout.AIutel.RawDog = webscout.AIutel.RawDog(
-                quiet=self._suppress_output,
-                internal_exec=self._internal_script_execution_enabled,
-                confirm_script=self._script_confirmation_required,
-                interpreter=self._selected_interpreter,
-            )
-
-            self._initial_prompt = self._rawdog_instance.intro_prompt
+            rawdog_class = getattr(webscout.AIutel, "RawDog", None)
+            if rawdog_class is None:
+                self._rawdog_enabled = False
+            else:
+                self._rawdog_instance = rawdog_class(
+                    quiet=self._suppress_output,
+                    internal_exec=self._internal_script_execution_enabled,
+                    confirm_script=self._script_confirmation_required,
+                    interpreter=self._selected_interpreter,
+                )
+                self._initial_prompt = self._rawdog_instance.intro_prompt
 
         # Initialize the selected AI model 
         self._ai_model = self._ai_provider_mapping[self._selected_provider](
