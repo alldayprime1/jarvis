@@ -1,5 +1,5 @@
 from TOOLS.TXT_DS_Converser import ConversationHistoryManager
-from BRAIN.AI.TEXT.API import Hugging_Face_TEXT
+from BRAIN.AI.TEXT.API import Groq_TEXT
 
 history_manager = ConversationHistoryManager()
 
@@ -12,6 +12,6 @@ while True:
 
         # print(history_manager.history)
         print("\033[1;36mAssistant: \033[0m", end="", flush=True)
-        assistant_response = Hugging_Face_TEXT.generate(history_manager.get_formatted_history(user_query), model="mistralai/Mixtral-8x7B-Instruct-v0.1", verbose=True)
+        assistant_response = Groq_TEXT.generate(history_manager.get_formatted_history(user_query), model="mixtral-8x7b-32768", verbose=True)
         # print(assistant_response)
         history_manager.update_history(user_query, assistant_response)

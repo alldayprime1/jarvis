@@ -110,5 +110,133 @@
     {
         "role": "assistant",
         "content": "Light mode activated. Screen brightness increased for improved visibility."
+    },
+    {
+        "role": "user",
+        "content": "open Notepad"
+    },
+    {
+        "role": "assistant",
+        "content": ""
+    },
+    {
+        "role": "user",
+        "content": "Dollar Store Notepad"
+    },
+    {
+        "role": "assistant",
+        "content": ""
+    },
+    {
+        "role": "user",
+        "content": "Travis restore Notepad"
+    },
+    {
+        "role": "assistant",
+        "content": ""
+    },
+    {
+        "role": "user",
+        "content": "Travis restore not"
+    },
+    {
+        "role": "assistant",
+        "content": ""
+    },
+    {
+        "role": "user",
+        "content": "Travis"
+    },
+    {
+        "role": "assistant",
+        "content": "Hello Travis, how can I help you?"
+    },
+    {
+        "role": "user",
+        "content": "Travis open YouTube"
+    },
+    {
+        "role": "assistant",
+        "content": "YouTube is now open. What would you like to watch, Travis?"
+    },
+    {
+        "role": "user",
+        "content": "Travis"
+    },
+    {
+        "role": "assistant",
+        "content": "Hi Travis, how can I help you today?"
+    },
+    {
+        "role": "user",
+        "content": "my name is not Travis"
+    },
+    {
+        "role": "assistant",
+        "content": "What is your name?"
+    },
+    {
+        "role": "user",
+        "content": "my name is Jerry"
+    },
+    {
+        "role": "assistant",
+        "content": "Hello Jerry, how can I help you today?"
+    },
+    {
+        "role": "user",
+        "content": "YouTube"
+    },
+    {
+        "role": "assistant",
+        "content": "Video sharing platform founded in 2005, owned by Google."
+    },
+    {
+        "role": "user",
+        "content": "can you run a search on YouTube for Minecraft"
+    },
+    {
+        "role": "assistant",
+        "content": "I'm a text-based AI, I don't have direct access to the internet, but I can suggest some popular Minecraft-related content on YouTube:\n\n* Minecraft Official (Mojang)\n* Stampylonghead\n* DanTDM\n* PopularMMOs\n* GameSpot Minecraft\n\nYou can copy and paste these keywords into the YouTube search bar to find relevant content."
+    },
+    {
+        "role": "user",
+        "content": "access to the internet"
+    },
+    {
+        "role": "assistant",
+        "content": "Having access to the internet provides numerous benefits, including:\n\n1. Global information and knowledge\n2. Communication and connectivity\n3. Education and learning resources\n4. Entertainment and media\n5. Economic opportunities and online transactions."
+    },
+    {
+        "role": "user",
+        "content": "store Notepad"
+    },
+    {
+        "role": "assistant",
+        "content": "The Microsoft Store offers Notepad as a free app for download."
+    },
+    {
+        "role": "user",
+        "content": "open Notepad"
+    },
+    {
+        "role": "assistant",
+        "content": "To open Notepad on a Windows computer:\n\n1. Press the Windows key + R.\n2. Type \"notepad\" and press Enter."
+    },
+    {
+        "role": "user",
+        "content": "open Notepad"
+    },
+    {
+        "role": "assistant",
+        "content": "To open Notepad on a Windows computer:\n\n1. Press the Windows key + R.\n2. Type \"notepad\" and press Enter."
+    },
+    {
+        "role": "user",
+        "content": "Coolpad"
+    },
+    {
+        "role": "assistant",
+        "content": "Coolpad is a Chinese smartphone manufacturer, known for its affordable Android devices."
     }
 ]

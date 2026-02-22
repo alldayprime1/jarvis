@@ -218,18 +218,15 @@ JARVIS-AGI/
    Vosk provides pre-trained models for various languages. To install the models for your desired language, follow these steps:
 
    - Go to the Vosk GitHub repository releases page: [Vosk GitHub Releases](https://github.com/alphacep/vosk-api/releases)
-   - Download the model folder for your language. For example, if you want English models, download the folder named `vosk-model-en-us-aspire-0.2`.
-   - Extract the contents of the folder into a directory named `ASSETS` in your project directory.
-   - Ensure that the extracted model folder is directly under the `ASSETS` directory, without any additional nesting.
-   - Now, you should have a structure like this: `<your-main-project-directory>/ASSETS/vosk-model-en-us-aspire-0.2`.
-   - Modify the `main.py` or any relevant script to point to the model directory. For example:
-     ```python
-     from ENGINE.STT.vosk_recog import speech_to_text
-
-     for speech in speech_to_text(model_path="ASSETS/Vosk/vosk-model-small-en-us-0.15"):
-         if speech != "":
-             print("Human >>", speech)
-     ```  
+   - Download `vosk-model-en-us-0.22` from the Vosk models page.
+   - Extract it under `ASSETS/Vosk/` in this project.
+   - Ensure this exact structure exists:
+     - `<your-main-project-directory>/ASSETS/Vosk/vosk-model-en-us-0.22`
+   - Configure `.env`:
+     - `STT_BACKEND=vosk`
+     - `VOSK_MODEL_PATH=ASSETS\\Vosk\\vosk-model-en-us-0.22`
+   - To use the existing online/Selenium STT instead, set:
+     - `STT_BACKEND=devsdocode`
 
 ## Usage
 

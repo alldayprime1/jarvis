@@ -2,16 +2,23 @@
 
 import concurrent.futures
 import os
+from dotenv import load_dotenv
+
+load_dotenv()
 
 """----------------------------------------------------------------------------------------------USER IMPORTS----------------------------------------------------------------------"""
 
 # from ENGINE.STT.vosk_recog import speech_to_text
 # from ENGINE.STT.NetHyTech import SpeechToTextListener
-from ENGINE.STT.DevsDoCode import SpeechToTextListener
+if os.getenv("STT_BACKEND", "devsdocode").lower() == "vosk":
+    from ENGINE.STT.vosk_listener import SpeechToTextListener
+else:
+    from ENGINE.STT.DevsDoCode import SpeechToTextListener
 
 # from ENGINE.TTS.deepAI import speak
 # from ENGINE.TTS.DeepGram import speak
-from ENGINE.TTS.speechify import speak
+# from ENGINE.TTS.speechify import speak
+from ENGINE.TTS.tts_router import speak
 # from ENGINE.TTS.edge_tts import speak
 # from ENGINE.TTS.stream_elements_api import speak
 # from ENGINE.TTS.ai_voice import speak, initiate_proxies
@@ -23,7 +30,7 @@ from BRAIN.AI.TEXT.API import deepInfra_TEXT
 # from BRAIN.AI.TEXT.API import Pi_Ai
 # from BRAIN.AI.TEXT.API import deepseek_ai
 from BRAIN.AI.TEXT.API import openGPT
-from BRAIN.AI.TEXT.API import Hugging_Face_TEXT
+from BRAIN.AI.TEXT.API import Groq_TEXT
 # from BRAIN.AI.TEXT.API import liaobots
 # from BRAIN.AI.TEXT.API import hugging_chat; hf_api = hugging_chat.HuggingChat_RE(model="microsoft/Phi-3-mini-4k-instruct")
 # from BRAIN.AI.TEXT.API import Blackbox_ai
